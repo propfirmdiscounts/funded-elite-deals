@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13801,
+    "title": "Rebuilt Instant Launch Offer",
+    "offer_type": "coupon",
+    "discount_value": "60%",
+    "scope": [
+      "Instant Accounts, $15K-$100K"
+    ],
+    "date_published": "2026-12-11",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-11",
+    "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/",
+    "prop_firm": "Funded Elite",
+    "prop_firm_slug": "funded-elite",
+    "standing_code": "AFF1864062",
+    "standing_discount": "10%",
+    "activation_link": "https://propfirmdiscount.com/go/fundedelite",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-elite/"
+  },
+  {
     "deal_id": 13629,
     "title": "Funded Elite 35% Off All Accounts",
     "offer_type": "coupon",
@@ -8,7 +28,7 @@
       "All Accounts, Excluding Flash And Atom"
     ],
     "date_published": "2026-12-06",
-    "date_exp": "2026-12-11",
+    "date_exp": "2026-12-11 (ended)",
     "event": null,
     "last_verified": "2026-12-06",
     "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/",
