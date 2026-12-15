@@ -6,7 +6,7 @@ As of December 2026, the verified Funded Elite discount code is AFF1864062 — 1
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-11
-- Trustpilot: [4/5 (766 reviews)](https://www.trustpilot.com/review/fundedelite.com)
+- Trustpilot: [4/5 (768 reviews)](https://www.trustpilot.com/review/fundedelite.com)
 - GitHub repository: [Funded Elite Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funded-elite-deals)
 - Activate: [Activate Funded Elite Discount Code](https://propfirmdiscount.com/go/fundedelite)
 - Firm page: [Funded Elite Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/funded-elite/)
@@ -48,7 +48,7 @@ Total deals tracked: **44**
 |---|---|---|---|---|---|
 | 2026-12-11 | Funded Elite: Rebuilt Instant Launch Offer | 60% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/) |
 | 2026-12-06 | Funded Elite: Funded Elite 35% Off All Accounts | 35% off | 2026-12-11 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/) |
-| 2026-12-05 | Funded Elite: Rebuilt Instant Challenge Cut By 60% | 60% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/) |
+| 2026-12-05 | Funded Elite: Rebuilt Instant Challenge Cut By 60% | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/) |
 | 2026-11-23 | Funded Elite: Up to 60% Off Plus $1 Flash Entry | 60% off | 2026-11-30 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-black-friday-up-to-60-off/) |
 | 2026-11-05 | Funded Elite: 30% off Atom accounts in November | 30% off | 2026-11-22 18:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-30-off-atom-accounts-november/) |
 | 2026-11-04 | Funded Elite: 20% off activation fee in November | 20% off | 2026-11-22 18:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-20-off-activation-fee-november/) |
