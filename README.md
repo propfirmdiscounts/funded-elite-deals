@@ -20,7 +20,7 @@ As of December 2026, the verified Funded Elite discount code is AFF1864062 — 1
 ## Latest Funded Elite deal: Rebuilt Instant Launch Offer
 
 - Published: 2026-12-11
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 60% off
 - Scope: Instant Accounts, $15K-$100K
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -38,7 +38,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funded Elite deal?**
 
-**Rebuilt Instant Launch Offer** — published 2026-12-11. Offer ends: Limited time. The offer is 60% off.
+**Rebuilt Instant Launch Offer** — published 2026-12-11. Offer ends: Ended. The offer is 60% off.
 
 ---
 
@@ -50,7 +50,7 @@ Total deals tracked: **44**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-11 | Funded Elite: Rebuilt Instant Launch Offer | 60% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/) |
+| 2026-12-11 | Funded Elite: Rebuilt Instant Launch Offer | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/) |
 | 2026-12-06 | Funded Elite: Funded Elite 35% Off All Accounts | 35% off | 2026-12-11 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/) |
 | 2026-12-05 | Funded Elite: Rebuilt Instant Challenge Cut By 60% | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/) |
 | 2026-11-23 | Funded Elite: Up to 60% Off Plus $1 Flash Entry | 60% off | 2026-11-30 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-black-friday-up-to-60-off/) |
