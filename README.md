@@ -20,7 +20,7 @@ As of December 2026, the verified Funded Elite discount code is AFF1864062 — 1
 ## Latest Funded Elite deal: Christmas 35% Off Free Retry
 
 - Published: 2026-12-22
-- Offer ends: 2026-12-23
+- Offer ends: 2026-12-23 (ended)
 - Offer: 35% off
 - Event: Christmas
 - Scope: Free Retry 1-Step And 2-Step Accounts
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funded Elite deal?**
 
-**Christmas 35% Off Free Retry** — published 2026-12-22. Offer ends: 2026-12-23. The offer is 35% off.
+**Christmas 35% Off Free Retry** — published 2026-12-22. Offer ends: 2026-12-23 (ended). The offer is 35% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **45**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-22 | Funded Elite: Christmas 35% Off Free Retry | 35% off | 2026-12-23 | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/) |
+| 2026-12-22 | Funded Elite: Christmas 35% Off Free Retry | 35% off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/) |
 | 2026-12-11 | Funded Elite: Rebuilt Instant Launch Offer | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/) |
 | 2026-12-06 | Funded Elite: Funded Elite 35% Off All Accounts | 35% off | 2026-12-11 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/) |
 | 2026-12-05 | Funded Elite: Rebuilt Instant Challenge Cut By 60% | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-challenge/) |
