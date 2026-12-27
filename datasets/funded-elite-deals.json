@@ -1,5 +1,65 @@
 [
   {
+    "deal_id": 14253,
+    "title": "Christmas $1 Flash Challenge Entry, Activation Later",
+    "offer_type": "deal",
+    "discount_value": "Only $1",
+    "scope": [
+      "Flash Challenge, Christmas Offers"
+    ],
+    "date_published": "2026-12-27",
+    "date_exp": "2026-12-31",
+    "event": "Christmas",
+    "last_verified": "2026-12-27",
+    "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/",
+    "prop_firm": "Funded Elite",
+    "prop_firm_slug": "funded-elite",
+    "standing_code": "AFF1864062",
+    "standing_discount": "10%",
+    "activation_link": "https://propfirmdiscount.com/go/fundedelite",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-elite/"
+  },
+  {
+    "deal_id": 14252,
+    "title": "40% Off Free Retry Christmas Accounts",
+    "offer_type": "coupon",
+    "discount_value": "40%",
+    "scope": [
+      "Free Retry, 1-Step, 2-Step, $25K, $50K, $100K, $200K, Christmas"
+    ],
+    "date_published": "2026-12-27",
+    "date_exp": "2026-12-30 18:59",
+    "event": "Christmas",
+    "last_verified": "2026-12-27",
+    "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/",
+    "prop_firm": "Funded Elite",
+    "prop_firm_slug": "funded-elite",
+    "standing_code": "AFF1864062",
+    "standing_discount": "10%",
+    "activation_link": "https://propfirmdiscount.com/go/fundedelite",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-elite/"
+  },
+  {
+    "deal_id": 14251,
+    "title": "60% Off New Instant Account Christmas",
+    "offer_type": "coupon",
+    "discount_value": "60%",
+    "scope": [
+      "New Instant Account, Christmas"
+    ],
+    "date_published": "2026-12-27",
+    "date_exp": "2026-12-30 18:59",
+    "event": "Christmas",
+    "last_verified": "2026-12-27",
+    "post_url": "https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/",
+    "prop_firm": "Funded Elite",
+    "prop_firm_slug": "funded-elite",
+    "standing_code": "AFF1864062",
+    "standing_discount": "10%",
+    "activation_link": "https://propfirmdiscount.com/go/fundedelite",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-elite/"
+  },
+  {
     "deal_id": 14041,
     "title": "Christmas 35% Off Free Retry",
     "offer_type": "coupon",
