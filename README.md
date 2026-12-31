@@ -52,8 +52,8 @@ Total deals tracked: **48**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-27 | Funded Elite: Christmas $1 Flash Challenge Entry, Activation Later | Only $1 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/) |
-| 2026-12-27 | Funded Elite: 40% Off Free Retry Christmas Accounts | 40% off | 2026-12-30 18:59 | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/) |
-| 2026-12-27 | Funded Elite: 60% Off New Instant Account Christmas | 60% off | 2026-12-30 18:59 | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/) |
+| 2026-12-27 | Funded Elite: 40% Off Free Retry Christmas Accounts | 40% off | 2026-12-30 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/) |
+| 2026-12-27 | Funded Elite: 60% Off New Instant Account Christmas | 60% off | 2026-12-30 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/) |
 | 2026-12-22 | Funded Elite: Christmas 35% Off Free Retry | 35% off | 2026-12-23 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-35-off-free-retry/) |
 | 2026-12-11 | Funded Elite: Rebuilt Instant Launch Offer | 60% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-60-off-rebuilt-instant-accounts/) |
 | 2026-12-06 | Funded Elite: Funded Elite 35% Off All Accounts | 35% off | 2026-12-11 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-35-off-all-accounts-december/) |
