@@ -1,6 +1,6 @@
 # Funded Elite Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Funded Elite discount code is AFF1864062 — 10% OFF, which can be applied on the checkout page anytime. The newest is "Christmas $1 Flash Challenge Entry, Activation Later".
+As of December 2026, the verified Funded Elite discount code is AFF1864062 — 10% OFF, which can be applied on the checkout page anytime. The newest is "Up to 70% Off Instant for New Year 2027".
 
 > Funded Elite runs a broad multi-market range, and this profile keeps it readable: company information, contact details and trader reviews, followed by regular fees by market, account type and size. Forex/CFD evaluations include 1-Step, 2-Step, Instant, Flash Activation, Catalyst and Elite Atom routes, while Elite, Nitro and Prime cover futures and perpetuals, each with target, drawdown and payout rules. Current deals and discount codes are listed on the separate Funded Elite deals page.
 >
@@ -9,23 +9,23 @@ As of December 2026, the verified Funded Elite discount code is AFF1864062 — 1
 - Code: AFF1864062
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-27
-- Trustpilot: [4/5 (754 reviews)](https://www.trustpilot.com/review/fundedelite.com)
+- Last deal published: 2026-12-31
+- Trustpilot: [4/5 (755 reviews)](https://www.trustpilot.com/review/fundedelite.com)
 - GitHub repository: [Funded Elite Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/funded-elite-deals)
 - Activate: [Activate Funded Elite Discount Code](https://propfirmdiscount.com/go/fundedelite)
 - Firm page: [Funded Elite Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/funded-elite/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Funded Elite API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Funded Elite deal: Christmas $1 Flash Challenge Entry, Activation Later
+## Latest Funded Elite deal: Up to 70% Off Instant for New Year 2027
 
-- Published: 2026-12-27
-- Offer ends: 2026-12-31
-- Offer: Only $1
-- Event: Christmas
-- Scope: Flash Challenge, Christmas Offers
+- Published: 2026-12-31
+- Offer ends: 2027-01-04
+- Offer: 70% off
+- Event: New Year's Eve
+- Scope: Instant Accounts 70% Off, Free Retry 50% Off, Flash Challenge Activation Fee 40% Off
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Funded Elite Deal Page](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/)
+- Deal page: [Funded Elite Deal Page](https://propfirmdiscount.com/deals/funded-elite/funded-elite-up-to-70-off-instant-new-year-2027/)
 
 ## Funded Elite Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funded Elite deal?**
 
-**Christmas $1 Flash Challenge Entry, Activation Later** — published 2026-12-27. Offer ends: 2026-12-31. The offer is Only $1.
+**Up to 70% Off Instant for New Year 2027** — published 2026-12-31. Offer ends: 2027-01-04. The offer is 70% off.
 
 ---
 
 ## Funded Elite Deals History
 
-Total deals tracked: **48**
+Total deals tracked: **49**
 
-### 2026 (39 deals)
+### 2026 (40 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-31 | Funded Elite: Up to 70% Off Instant for New Year 2027 | 70% off | 2027-01-04 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-up-to-70-off-instant-new-year-2027/) |
 | 2026-12-27 | Funded Elite: Christmas $1 Flash Challenge Entry, Activation Later | Only $1 | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-1-flash-challenge-entry/) |
 | 2026-12-27 | Funded Elite: 40% Off Free Retry Christmas Accounts | 40% off | 2026-12-30 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-40-off-free-retry/) |
 | 2026-12-27 | Funded Elite: 60% Off New Instant Account Christmas | 60% off | 2026-12-30 18:59 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-christmas-60-off-instant-account/) |
